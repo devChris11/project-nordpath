@@ -1,0 +1,96 @@
+{
+  "route": {
+    "routeId": "NP-2024-0892",
+    "origin": {
+      "city": "Gothenburg",
+      "country": "SE",
+      "coordinates": [11.9746, 57.7089],
+      "address": "Gothenburg Logistics Hub, Hisingen"
+    },
+    "destination": {
+      "city": "Helsinki",
+      "country": "FI",
+      "coordinates": [24.9384, 60.1699],
+      "address": "Helsinki Distribution Center, Vuosaari"
+    },
+    "totalDistance": 1247,
+    "estimatedDuration": 1020,
+    "departureTime": "2024-12-07T06:00:00Z",
+    "currentProgress": 0
+  },
+  "routeCoordinates": [
+    [11.9746, 57.7089],
+    [12.2935, 58.2834],
+    [13.0038, 58.5879],
+    [14.1567, 58.9124],
+    [15.6257, 59.3293],
+    [16.5448, 59.6099],
+    [17.1083, 59.9138],
+    [18.0686, 59.3293],
+    [17.6389, 59.8585],
+    [17.4518, 60.1253],
+    [17.1412, 60.6749],
+    [17.3068, 62.3908],
+    [17.9389, 63.1792],
+    [20.2630, 63.8258],
+    [21.4869, 63.0963],
+    [21.7679, 62.6000],
+    [22.8400, 61.4858],
+    [23.7610, 61.4978],
+    [24.4684, 60.9928],
+    [24.9384, 60.1699]
+  ],
+  "waypoints": [
+    {
+      "name": "Gothenburg (Start)",
+      "coordinates": [11.9746, 57.7089],
+      "distanceFromStart": 0
+    },
+    {
+      "name": "Jönköping",
+      "coordinates": [14.1567, 57.7826],
+      "distanceFromStart": 150
+    },
+    {
+      "name": "Norrköping",
+      "coordinates": [16.1924, 58.5877],
+      "distanceFromStart": 280
+    },
+    {
+      "name": "Stockholm",
+      "coordinates": [18.0686, 59.3293],
+      "distanceFromStart": 395
+    },
+    {
+      "name": "Uppsala",
+      "coordinates": [17.6389, 59.8585],
+      "distanceFromStart": 465
+    },
+    {
+      "name": "Gävle",
+      "coordinates": [17.1412, 60.6749],
+      "distanceFromStart": 545
+    },
+    {
+      "name": "Sundsvall",
+      "coordinates": [17.3068, 62.3908],
+      "distanceFromStart": 735
+    },
+    {
+      "name": "Vaasa (Ferry Port)",
+      "coordinates": [21.6160, 63.0963],
+      "distanceFromStart": 985
+    },
+    {
+      "name": "Tampere",
+      "coordinates": [23.7610, 61.4978],
+      "distanceFromStart": 1100
+    },
+    {
+      "name": "Helsinki (End)",
+      "coordinates": [24.9384, 60.1699],
+      "distanceFromStart": 1247
+    }
+  ]
+}
+

@@ -1,0 +1,555 @@
+{
+  "restStops": [
+    {
+      "restStopId": "RS-001",
+      "name": "Truckers Stop Norrköping",
+      "coordinates": [16.1832, 58.5912],
+      "city": "Norrköping",
+      "country": "SE",
+      "distance": 12,
+      "rating": 4.5,
+      "reviewCount": 234,
+      "amenities": ["truck_parking", "hot_meals", "showers", "sleeping", "fika_quality", "fuel", "wifi"],
+      "fikaQuality": true,
+      "parkingStatus": {
+        "available": 18,
+        "total": 35,
+        "lastUpdated": "2024-12-07T08:30:00Z"
+      },
+      "hours": {
+        "open": "00:00",
+        "close": "23:59",
+        "is24h": true
+      }
+    },
+    {
+      "restStopId": "RS-002",
+      "name": "Scandic Rastplats Södertälje",
+      "coordinates": [17.6357, 59.1954],
+      "city": "Södertälje",
+      "country": "SE",
+      "distance": 45,
+      "rating": 4.2,
+      "reviewCount": 187,
+      "amenities": ["truck_parking", "hot_meals", "fuel", "wifi", "fika_quality"],
+      "fikaQuality": true,
+      "parkingStatus": {
+        "available": 8,
+        "total": 25,
+        "lastUpdated": "2024-12-07T08:15:00Z"
+      },
+      "hours": {
+        "open": "05:00",
+        "close": "23:00",
+        "is24h": false
+      }
+    },
+    {
+      "restStopId": "RS-003",
+      "name": "E4 Truck Center Uppsala",
+      "coordinates": [17.5842, 59.9123],
+      "city": "Uppsala",
+      "country": "SE",
+      "distance": 78,
+      "rating": 4.7,
+      "reviewCount": 312,
+      "amenities": ["truck_parking", "hot_meals", "showers", "sleeping", "fika_quality", "fuel", "electric_hookup", "wifi"],
+      "fikaQuality": true,
+      "parkingStatus": {
+        "available": 22,
+        "total": 50,
+        "lastUpdated": "2024-12-07T08:45:00Z"
+      },
+      "hours": {
+        "open": "00:00",
+        "close": "23:59",
+        "is24h": true
+      }
+    },
+    {
+      "restStopId": "RS-004",
+      "name": "Gävle Hamn Rastplats",
+      "coordinates": [17.1523, 60.6834],
+      "city": "Gävle",
+      "country": "SE",
+      "distance": 142,
+      "rating": 3.8,
+      "reviewCount": 156,
+      "amenities": ["truck_parking", "fuel", "wifi"],
+      "fikaQuality": false,
+      "parkingStatus": {
+        "available": 12,
+        "total": 20,
+        "lastUpdated": "2024-12-07T07:30:00Z"
+      },
+      "hours": {
+        "open": "06:00",
+        "close": "22:00",
+        "is24h": false
+      }
+    },
+    {
+      "restStopId": "RS-005",
+      "name": "Preem Truckstop Hudiksvall",
+      "coordinates": [17.1056, 61.7273],
+      "city": "Hudiksvall",
+      "country": "SE",
+      "distance": 198,
+      "rating": 4.1,
+      "reviewCount": 89,
+      "amenities": ["truck_parking", "hot_meals", "showers", "fuel", "wifi"],
+      "fikaQuality": false,
+      "parkingStatus": {
+        "available": 5,
+        "total": 15,
+        "lastUpdated": "2024-12-07T08:00:00Z"
+      },
+      "hours": {
+        "open": "00:00",
+        "close": "23:59",
+        "is24h": true
+      }
+    },
+    {
+      "restStopId": "RS-006",
+      "name": "Sundsvall Transport Terminal",
+      "coordinates": [17.2945, 62.4012],
+      "city": "Sundsvall",
+      "country": "SE",
+      "distance": 267,
+      "rating": 4.4,
+      "reviewCount": 178,
+      "amenities": ["truck_parking", "hot_meals", "showers", "sleeping", "fika_quality", "fuel", "electric_hookup", "wifi"],
+      "fikaQuality": true,
+      "parkingStatus": {
+        "available": 15,
+        "total": 40,
+        "lastUpdated": "2024-12-07T08:20:00Z"
+      },
+      "hours": {
+        "open": "00:00",
+        "close": "23:59",
+        "is24h": true
+      }
+    },
+    {
+      "restStopId": "RS-007",
+      "name": "Circle K Truck Härnösand",
+      "coordinates": [17.9378, 62.6323],
+      "city": "Härnösand",
+      "country": "SE",
+      "distance": 295,
+      "rating": 3.6,
+      "reviewCount": 67,
+      "amenities": ["truck_parking", "fuel", "wifi"],
+      "fikaQuality": false,
+      "parkingStatus": {
+        "available": 3,
+        "total": 12,
+        "lastUpdated": "2024-12-07T07:45:00Z"
+      },
+      "hours": {
+        "open": "05:00",
+        "close": "23:00",
+        "is24h": false
+      }
+    },
+    {
+      "restStopId": "RS-008",
+      "name": "Örnsköldsvik Truck Center",
+      "coordinates": [18.7156, 63.2908],
+      "city": "Örnsköldsvik",
+      "country": "SE",
+      "distance": 345,
+      "rating": 4.3,
+      "reviewCount": 124,
+      "amenities": ["truck_parking", "hot_meals", "showers", "sleeping", "fuel", "wifi"],
+      "fikaQuality": false,
+      "parkingStatus": {
+        "available": 10,
+        "total": 28,
+        "lastUpdated": "2024-12-07T08:10:00Z"
+      },
+      "hours": {
+        "open": "00:00",
+        "close": "23:59",
+        "is24h": true
+      }
+    },
+    {
+      "restStopId": "RS-009",
+      "name": "Umeå Logistikpark",
+      "coordinates": [20.2630, 63.8258],
+      "city": "Umeå",
+      "country": "SE",
+      "distance": 412,
+      "rating": 4.6,
+      "reviewCount": 203,
+      "amenities": ["truck_parking", "hot_meals", "showers", "sleeping", "fika_quality", "fuel", "electric_hookup", "wifi"],
+      "fikaQuality": true,
+      "parkingStatus": {
+        "available": 20,
+        "total": 45,
+        "lastUpdated": "2024-12-07T08:35:00Z"
+      },
+      "hours": {
+        "open": "00:00",
+        "close": "23:59",
+        "is24h": true
+      }
+    },
+    {
+      "restStopId": "RS-010",
+      "name": "OKQ8 Skellefteå",
+      "coordinates": [20.9528, 64.7507],
+      "city": "Skellefteå",
+      "country": "SE",
+      "distance": 478,
+      "rating": 3.9,
+      "reviewCount": 95,
+      "amenities": ["truck_parking", "hot_meals", "fuel", "wifi"],
+      "fikaQuality": false,
+      "parkingStatus": {
+        "available": 7,
+        "total": 18,
+        "lastUpdated": "2024-12-07T07:55:00Z"
+      },
+      "hours": {
+        "open": "06:00",
+        "close": "22:00",
+        "is24h": false
+      }
+    },
+    {
+      "restStopId": "RS-011",
+      "name": "Wasaline Ferry Terminal",
+      "coordinates": [21.4832, 63.1012],
+      "city": "Umeå/Vaasa",
+      "country": "SE",
+      "distance": 520,
+      "rating": 4.0,
+      "reviewCount": 156,
+      "amenities": ["truck_parking", "hot_meals", "wifi"],
+      "fikaQuality": false,
+      "parkingStatus": {
+        "available": 25,
+        "total": 60,
+        "lastUpdated": "2024-12-07T08:25:00Z"
+      },
+      "hours": {
+        "open": "00:00",
+        "close": "23:59",
+        "is24h": true
+      }
+    },
+    {
+      "restStopId": "RS-012",
+      "name": "ABC Vaasa Satamatie",
+      "coordinates": [21.5923, 63.0867],
+      "city": "Vaasa",
+      "country": "FI",
+      "distance": 548,
+      "rating": 4.2,
+      "reviewCount": 189,
+      "amenities": ["truck_parking", "hot_meals", "showers", "fika_quality", "fuel", "wifi"],
+      "fikaQuality": true,
+      "parkingStatus": {
+        "available": 14,
+        "total": 30,
+        "lastUpdated": "2024-12-07T08:40:00Z"
+      },
+      "hours": {
+        "open": "00:00",
+        "close": "23:59",
+        "is24h": true
+      }
+    },
+    {
+      "restStopId": "RS-013",
+      "name": "Shell Seinäjoki E12",
+      "coordinates": [22.8278, 62.7945],
+      "city": "Seinäjoki",
+      "country": "FI",
+      "distance": 612,
+      "rating": 3.7,
+      "reviewCount": 78,
+      "amenities": ["truck_parking", "fuel", "wifi"],
+      "fikaQuality": false,
+      "parkingStatus": {
+        "available": 6,
+        "total": 14,
+        "lastUpdated": "2024-12-07T07:40:00Z"
+      },
+      "hours": {
+        "open": "06:00",
+        "close": "23:00",
+        "is24h": false
+      }
+    },
+    {
+      "restStopId": "RS-014",
+      "name": "Neste Truck Jyväskylä",
+      "coordinates": [25.7473, 62.2426],
+      "city": "Jyväskylä",
+      "country": "FI",
+      "distance": 678,
+      "rating": 4.4,
+      "reviewCount": 234,
+      "amenities": ["truck_parking", "hot_meals", "showers", "sleeping", "fuel", "electric_hookup", "wifi"],
+      "fikaQuality": false,
+      "parkingStatus": {
+        "available": 12,
+        "total": 35,
+        "lastUpdated": "2024-12-07T08:15:00Z"
+      },
+      "hours": {
+        "open": "00:00",
+        "close": "23:59",
+        "is24h": true
+      }
+    },
+    {
+      "restStopId": "RS-015",
+      "name": "Tampere Truck Terminal",
+      "coordinates": [23.7845, 61.4891],
+      "city": "Tampere",
+      "country": "FI",
+      "distance": 745,
+      "rating": 4.5,
+      "reviewCount": 287,
+      "amenities": ["truck_parking", "hot_meals", "showers", "sleeping", "fika_quality", "fuel", "electric_hookup", "wifi"],
+      "fikaQuality": true,
+      "parkingStatus": {
+        "available": 18,
+        "total": 42,
+        "lastUpdated": "2024-12-07T08:30:00Z"
+      },
+      "hours": {
+        "open": "00:00",
+        "close": "23:59",
+        "is24h": true
+      }
+    },
+    {
+      "restStopId": "RS-016",
+      "name": "ABC Hämeenlinna",
+      "coordinates": [24.4606, 60.9945],
+      "city": "Hämeenlinna",
+      "country": "FI",
+      "distance": 812,
+      "rating": 4.1,
+      "reviewCount": 167,
+      "amenities": ["truck_parking", "hot_meals", "showers", "fuel", "wifi"],
+      "fikaQuality": false,
+      "parkingStatus": {
+        "available": 9,
+        "total": 22,
+        "lastUpdated": "2024-12-07T08:05:00Z"
+      },
+      "hours": {
+        "open": "05:00",
+        "close": "24:00",
+        "is24h": false
+      }
+    },
+    {
+      "restStopId": "RS-017",
+      "name": "Vantaa Truck Park",
+      "coordinates": [25.0378, 60.2934],
+      "city": "Vantaa",
+      "country": "FI",
+      "distance": 865,
+      "rating": 4.3,
+      "reviewCount": 198,
+      "amenities": ["truck_parking", "hot_meals", "showers", "sleeping", "fuel", "wifi"],
+      "fikaQuality": false,
+      "parkingStatus": {
+        "available": 8,
+        "total": 30,
+        "lastUpdated": "2024-12-07T08:50:00Z"
+      },
+      "hours": {
+        "open": "00:00",
+        "close": "23:59",
+        "is24h": true
+      }
+    },
+    {
+      "restStopId": "RS-018",
+      "name": "Linköping Truckers Café",
+      "coordinates": [15.6257, 58.4108],
+      "city": "Linköping",
+      "country": "SE",
+      "distance": 95,
+      "rating": 4.8,
+      "reviewCount": 156,
+      "amenities": ["truck_parking", "hot_meals", "fika_quality", "wifi"],
+      "fikaQuality": true,
+      "parkingStatus": {
+        "available": 4,
+        "total": 12,
+        "lastUpdated": "2024-12-07T08:00:00Z"
+      },
+      "hours": {
+        "open": "06:00",
+        "close": "20:00",
+        "is24h": false
+      }
+    },
+    {
+      "restStopId": "RS-019",
+      "name": "St1 Enköping",
+      "coordinates": [17.0789, 59.6356],
+      "city": "Enköping",
+      "country": "SE",
+      "distance": 68,
+      "rating": 3.5,
+      "reviewCount": 89,
+      "amenities": ["truck_parking", "fuel", "wifi"],
+      "fikaQuality": false,
+      "parkingStatus": {
+        "available": 10,
+        "total": 16,
+        "lastUpdated": "2024-12-07T07:50:00Z"
+      },
+      "hours": {
+        "open": "00:00",
+        "close": "23:59",
+        "is24h": true
+      }
+    },
+    {
+      "restStopId": "RS-020",
+      "name": "Ingo Tierp",
+      "coordinates": [17.5134, 60.3412],
+      "city": "Tierp",
+      "country": "SE",
+      "distance": 112,
+      "rating": 3.9,
+      "reviewCount": 67,
+      "amenities": ["truck_parking", "hot_meals", "fuel"],
+      "fikaQuality": false,
+      "parkingStatus": {
+        "available": 6,
+        "total": 10,
+        "lastUpdated": "2024-12-07T07:35:00Z"
+      },
+      "hours": {
+        "open": "06:00",
+        "close": "22:00",
+        "is24h": false
+      }
+    },
+    {
+      "restStopId": "RS-021",
+      "name": "Söderhamn Truck Service",
+      "coordinates": [17.0645, 61.3045],
+      "city": "Söderhamn",
+      "country": "SE",
+      "distance": 178,
+      "rating": 4.0,
+      "reviewCount": 112,
+      "amenities": ["truck_parking", "hot_meals", "showers", "fuel", "electric_hookup", "wifi"],
+      "fikaQuality": false,
+      "parkingStatus": {
+        "available": 11,
+        "total": 24,
+        "lastUpdated": "2024-12-07T08:25:00Z"
+      },
+      "hours": {
+        "open": "00:00",
+        "close": "23:59",
+        "is24h": true
+      }
+    },
+    {
+      "restStopId": "RS-022",
+      "name": "Bollnäs Fika & Fuel",
+      "coordinates": [16.3945, 61.3478],
+      "city": "Bollnäs",
+      "country": "SE",
+      "distance": 185,
+      "rating": 4.6,
+      "reviewCount": 145,
+      "amenities": ["truck_parking", "hot_meals", "fika_quality", "fuel", "wifi"],
+      "fikaQuality": true,
+      "parkingStatus": {
+        "available": 7,
+        "total": 15,
+        "lastUpdated": "2024-12-07T08:10:00Z"
+      },
+      "hours": {
+        "open": "05:00",
+        "close": "22:00",
+        "is24h": false
+      }
+    },
+    {
+      "restStopId": "RS-023",
+      "name": "Ljusdal Transport Hub",
+      "coordinates": [16.0912, 61.8289],
+      "city": "Ljusdal",
+      "country": "SE",
+      "distance": 225,
+      "rating": 4.2,
+      "reviewCount": 98,
+      "amenities": ["truck_parking", "hot_meals", "showers", "sleeping", "fuel", "wifi"],
+      "fikaQuality": false,
+      "parkingStatus": {
+        "available": 14,
+        "total": 28,
+        "lastUpdated": "2024-12-07T07:55:00Z"
+      },
+      "hours": {
+        "open": "00:00",
+        "close": "23:59",
+        "is24h": true
+      }
+    },
+    {
+      "restStopId": "RS-024",
+      "name": "Lahti Truck Stop",
+      "coordinates": [25.6612, 60.9827],
+      "city": "Lahti",
+      "country": "FI",
+      "distance": 835,
+      "rating": 4.0,
+      "reviewCount": 134,
+      "amenities": ["truck_parking", "hot_meals", "showers", "fuel", "wifi"],
+      "fikaQuality": false,
+      "parkingStatus": {
+        "available": 10,
+        "total": 25,
+        "lastUpdated": "2024-12-07T08:20:00Z"
+      },
+      "hours": {
+        "open": "00:00",
+        "close": "23:59",
+        "is24h": true
+      }
+    },
+    {
+      "restStopId": "RS-025",
+      "name": "Helsinki Vuosaari Terminal",
+      "coordinates": [25.1345, 60.2156],
+      "city": "Helsinki",
+      "country": "FI",
+      "distance": 890,
+      "rating": 3.8,
+      "reviewCount": 178,
+      "amenities": ["truck_parking", "hot_meals", "showers", "fuel", "wifi"],
+      "fikaQuality": false,
+      "parkingStatus": {
+        "available": 5,
+        "total": 40,
+        "lastUpdated": "2024-12-07T08:45:00Z"
+      },
+      "hours": {
+        "open": "00:00",
+        "close": "23:59",
+        "is24h": true
+      }
+    }
+  ]
+}
+

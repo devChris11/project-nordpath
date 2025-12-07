@@ -1,0 +1,95 @@
+{
+  "roadAlerts": [
+    {
+      "alertId": "RA-001",
+      "type": "black_ice",
+      "severity": "caution",
+      "title": "Black Ice Warning - E4 Gävle Region",
+      "description": "Sections of black ice reported between Gävle and Söderhamn. Road surface temperature below freezing despite recent de-icing. Exercise caution on bridges and overpasses.",
+      "affectedSegment": {
+        "startCoordinates": [17.1412, 60.6749],
+        "endCoordinates": [17.0645, 61.3045],
+        "roadName": "E4",
+        "description": "E4 between Gävle and Söderhamn, particularly km 245-310"
+      },
+      "source": "Trafikverket",
+      "validFrom": "2024-12-07T05:00:00Z",
+      "validUntil": "2024-12-07T14:00:00Z",
+      "recommendedAction": "Reduce speed by 20 km/h. Maintain increased following distance. Avoid sudden braking or steering.",
+      "distanceFromCurrent": 142
+    },
+    {
+      "alertId": "RA-002",
+      "type": "snow",
+      "severity": "warning",
+      "title": "Heavy Snowfall Expected - North of Sundsvall",
+      "description": "Meteorological warning: Heavy snowfall expected to begin at 17:00 and continue through the night. Accumulation of 15-25 cm predicted. Visibility may drop below 100 meters.",
+      "affectedSegment": {
+        "startCoordinates": [17.3068, 62.3908],
+        "endCoordinates": [17.9378, 62.6323],
+        "roadName": "E4",
+        "description": "E4 from Sundsvall northward to Härnösand and beyond"
+      },
+      "source": "SMHI",
+      "validFrom": "2024-12-07T17:00:00Z",
+      "validUntil": "2024-12-08T06:00:00Z",
+      "recommendedAction": "Plan to reach Sundsvall before 17:00 or arrange overnight parking. Consider delaying departure if north of Sundsvall.",
+      "distanceFromCurrent": 267
+    },
+    {
+      "alertId": "RA-003",
+      "type": "wind",
+      "severity": "info",
+      "title": "Strong Crosswinds - Öresund Region",
+      "description": "Strong westerly winds of 15-20 m/s expected in the Öresund strait area. May affect high-sided vehicles on exposed stretches.",
+      "affectedSegment": {
+        "startCoordinates": [12.8945, 55.5876],
+        "endCoordinates": [12.6534, 55.6123],
+        "roadName": "E20/Öresund Bridge",
+        "description": "Öresund Bridge and approaches"
+      },
+      "source": "DMI",
+      "validFrom": "2024-12-07T10:00:00Z",
+      "validUntil": "2024-12-07T22:00:00Z",
+      "recommendedAction": "High-sided vehicles should check bridge status before approach. Reduce speed in exposed areas.",
+      "distanceFromCurrent": 450
+    },
+    {
+      "alertId": "RA-004",
+      "type": "construction",
+      "severity": "info",
+      "title": "Lane Closure - E18 Near Enköping",
+      "description": "Scheduled road works with single lane operation. Traffic lights controlling alternating traffic flow. Expected delays of 10-15 minutes.",
+      "affectedSegment": {
+        "startCoordinates": [17.0234, 59.6189],
+        "endCoordinates": [17.1456, 59.6423],
+        "roadName": "E18",
+        "description": "E18 west of Enköping, km 78-82"
+      },
+      "source": "Trafikverket",
+      "validFrom": "2024-12-07T08:00:00Z",
+      "validUntil": "2024-12-07T16:00:00Z",
+      "recommendedAction": "Allow extra 15 minutes for this stretch. Follow temporary traffic signals.",
+      "distanceFromCurrent": 68
+    },
+    {
+      "alertId": "RA-005",
+      "type": "fog",
+      "severity": "caution",
+      "title": "Dense Fog Patches - Finnish Lake District",
+      "description": "Dense fog patches forming over lakes and low-lying areas in the Finnish interior. Visibility locally reduced to 50-200 meters, particularly between Tampere and Helsinki.",
+      "affectedSegment": {
+        "startCoordinates": [23.7610, 61.4978],
+        "endCoordinates": [24.9384, 60.1699],
+        "roadName": "E12/E3",
+        "description": "Routes between Tampere and Helsinki via Hämeenlinna"
+      },
+      "source": "FMI",
+      "validFrom": "2024-12-08T05:00:00Z",
+      "validUntil": "2024-12-08T11:00:00Z",
+      "recommendedAction": "Use fog lights. Maintain safe following distance. Be prepared for sudden visibility changes.",
+      "distanceFromCurrent": 745
+    }
+  ]
+}
+

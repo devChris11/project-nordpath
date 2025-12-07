@@ -1,0 +1,200 @@
+{
+  "borderCrossings": [
+    {
+      "crossingId": "BC-001",
+      "name": "Wasaline Ferry Crossing",
+      "fromCountry": "SE",
+      "toCountry": "FI",
+      "coordinates": [21.4869, 63.0963],
+      "distanceFromCurrent": 520,
+      "currentWaitTime": 25,
+      "lastUpdated": "2024-12-07T08:30:00Z",
+      "requiredDocuments": [
+        {
+          "id": "DOC-001",
+          "name": "CMR Consignment Note",
+          "required": true,
+          "isReady": false,
+          "note": "Must be completed with all shipment details"
+        },
+        {
+          "id": "DOC-002",
+          "name": "Driver's Passport/ID",
+          "required": true,
+          "isReady": false,
+          "note": "Valid EU passport or national ID card"
+        },
+        {
+          "id": "DOC-003",
+          "name": "Vehicle Registration",
+          "required": true,
+          "isReady": false,
+          "note": "Original document required"
+        },
+        {
+          "id": "DOC-004",
+          "name": "Driving License",
+          "required": true,
+          "isReady": false,
+          "note": "Valid Category C+E license"
+        },
+        {
+          "id": "DOC-005",
+          "name": "Tachograph Records",
+          "required": true,
+          "isReady": false,
+          "note": "Current day + previous 28 days"
+        },
+        {
+          "id": "DOC-006",
+          "name": "ADR Certificate",
+          "required": false,
+          "isReady": false,
+          "note": "Only if carrying dangerous goods"
+        },
+        {
+          "id": "DOC-007",
+          "name": "Ferry Booking Confirmation",
+          "required": true,
+          "isReady": false,
+          "note": "Wasaline booking reference"
+        },
+        {
+          "id": "DOC-008",
+          "name": "Customs Declaration (if non-EU goods)",
+          "required": false,
+          "isReady": false,
+          "note": "T1/T2 transit document if applicable"
+        }
+      ],
+      "tollInfo": {
+        "system": "Wasaline Ferry",
+        "estimatedCost": 185,
+        "currency": "EUR",
+        "paymentMethods": ["Credit Card", "Invoice", "Pre-booked"]
+      },
+      "emergencyContacts": [
+        {
+          "name": "Wasaline Customer Service",
+          "phone": "+46 90 185 200",
+          "type": "customs"
+        },
+        {
+          "name": "Swedish Coast Guard",
+          "phone": "+46 10 204 90 00",
+          "type": "police"
+        },
+        {
+          "name": "Finland Border Guard",
+          "phone": "+358 295 420 000",
+          "type": "police"
+        },
+        {
+          "name": "Roadside Assistance SE",
+          "phone": "+46 20 912 912",
+          "type": "roadside"
+        }
+      ]
+    },
+    {
+      "crossingId": "BC-002",
+      "name": "Haparanda-Tornio Border",
+      "fromCountry": "SE",
+      "toCountry": "FI",
+      "coordinates": [24.1475, 65.8434],
+      "distanceFromCurrent": 890,
+      "currentWaitTime": 15,
+      "lastUpdated": "2024-12-07T08:15:00Z",
+      "requiredDocuments": [
+        {
+          "id": "DOC-101",
+          "name": "CMR Consignment Note",
+          "required": true,
+          "isReady": false,
+          "note": "Complete with Finnish delivery addresses"
+        },
+        {
+          "id": "DOC-102",
+          "name": "Driver's Passport/ID",
+          "required": true,
+          "isReady": false,
+          "note": "Valid EU passport or national ID"
+        },
+        {
+          "id": "DOC-103",
+          "name": "Vehicle Registration",
+          "required": true,
+          "isReady": false,
+          "note": "Vehicle registration certificate"
+        },
+        {
+          "id": "DOC-104",
+          "name": "Driving License",
+          "required": true,
+          "isReady": false,
+          "note": "Category C+E with valid CPC"
+        },
+        {
+          "id": "DOC-105",
+          "name": "Insurance Green Card",
+          "required": true,
+          "isReady": false,
+          "note": "Valid motor insurance certificate"
+        },
+        {
+          "id": "DOC-106",
+          "name": "Tachograph Records",
+          "required": true,
+          "isReady": false,
+          "note": "Digital tachograph data for inspection"
+        },
+        {
+          "id": "DOC-107",
+          "name": "Temperature Records",
+          "required": false,
+          "isReady": false,
+          "note": "Required for temperature-controlled cargo"
+        }
+      ],
+      "tollInfo": {
+        "system": "No toll",
+        "estimatedCost": 0,
+        "currency": "EUR",
+        "paymentMethods": ["N/A"]
+      },
+      "emergencyContacts": [
+        {
+          "name": "Haparanda Police",
+          "phone": "+46 114 14",
+          "type": "police"
+        },
+        {
+          "name": "Tornio Police",
+          "phone": "+358 295 416 855",
+          "type": "police"
+        },
+        {
+          "name": "Finnish Customs Tornio",
+          "phone": "+358 295 5200",
+          "type": "customs"
+        },
+        {
+          "name": "Ambulance Sweden",
+          "phone": "112",
+          "type": "medical"
+        },
+        {
+          "name": "Ambulance Finland",
+          "phone": "112",
+          "type": "medical"
+        },
+        {
+          "name": "Assistance Kansen FI",
+          "phone": "+358 800 900 800",
+          "type": "roadside"
+        }
+      ]
+    }
+  ]
+}
+

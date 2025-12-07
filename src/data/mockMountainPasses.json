@@ -1,0 +1,42 @@
+{
+  "mountainPasses": [
+    {
+      "passId": "MP-001",
+      "name": "Riksgränsen Pass",
+      "elevation": 515,
+      "coordinates": [18.1256, 68.4267],
+      "status": "open",
+      "conditions": "Road clear and salted. Good visibility. Light traffic.",
+      "webcamUrl": "https://trafikverket.se/webcam/riksgransen"
+    },
+    {
+      "passId": "MP-002",
+      "name": "Stekenjokk Pass",
+      "elevation": 890,
+      "coordinates": [14.8234, 64.9145],
+      "status": "chains_required",
+      "conditions": "Fresh snow on road surface. Chains or winter tires mandatory. Reduced visibility at summit. Snow plowing in progress.",
+      "alternativeRoute": {
+        "description": "Via E45 through Dorotea - longer but lower elevation route",
+        "addedDistance": 78,
+        "addedTime": 65
+      },
+      "webcamUrl": "https://trafikverket.se/webcam/stekenjokk"
+    },
+    {
+      "passId": "MP-003",
+      "name": "Flatruet Pass",
+      "elevation": 975,
+      "coordinates": [12.6789, 62.4567],
+      "status": "closed",
+      "conditions": "CLOSED due to severe weather. Heavy snowfall and strong winds. Road impassable. Expected to reopen tomorrow morning pending conditions.",
+      "alternativeRoute": {
+        "description": "Via Route 84 through Sveg - main alternative route",
+        "addedDistance": 95,
+        "addedTime": 80
+      },
+      "webcamUrl": "https://trafikverket.se/webcam/flatruet"
+    }
+  ]
+}
+

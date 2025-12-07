@@ -1,0 +1,107 @@
+{
+  "deliveries": [
+    {
+      "stopId": "DEL-001",
+      "sequence": 1,
+      "status": "pending",
+      "company": "Ericsson AB - Kista",
+      "address": "Torshamnsgatan 21",
+      "city": "Stockholm",
+      "country": "SE",
+      "coordinates": [17.9447, 59.4046],
+      "scheduledWindow": {
+        "start": "2024-12-07T09:00:00Z",
+        "end": "2024-12-07T11:00:00Z"
+      },
+      "specialInstructions": "Use rear loading dock B. Security check required - allow 15 min. Forklift available on site.",
+      "contactPhone": "+46 10 719 0000",
+      "requiredDocuments": ["CMR", "Delivery Note", "Packing List"]
+    },
+    {
+      "stopId": "DEL-002",
+      "sequence": 2,
+      "status": "pending",
+      "company": "ICA Maxi Stormarknad Uppsala",
+      "address": "Stålgatan 20",
+      "city": "Uppsala",
+      "country": "SE",
+      "coordinates": [17.6517, 59.8466],
+      "scheduledWindow": {
+        "start": "2024-12-07T11:30:00Z",
+        "end": "2024-12-07T13:00:00Z"
+      },
+      "specialInstructions": "Call 30 minutes before arrival. Temperature-controlled goods - maintain 2-8°C. Unload within 30 min.",
+      "contactPhone": "+46 18 60 50 00",
+      "requiredDocuments": ["CMR", "Delivery Note", "Temperature Log"]
+    },
+    {
+      "stopId": "DEL-003",
+      "sequence": 3,
+      "status": "pending",
+      "company": "Nordic Cold Storage AB",
+      "address": "Hamnvägen 15",
+      "city": "Gävle",
+      "country": "SE",
+      "coordinates": [17.1834, 60.6936],
+      "scheduledWindow": {
+        "start": "2024-12-07T15:00:00Z",
+        "end": "2024-12-07T17:00:00Z"
+      },
+      "specialInstructions": "Frozen goods transfer. Dock 3 assigned. PPE required in cold storage area (-18°C). Company forklift will handle unloading.",
+      "contactPhone": "+46 26 65 80 00",
+      "requiredDocuments": ["CMR", "Delivery Note", "Temperature Log", "Packing List"]
+    },
+    {
+      "stopId": "DEL-004",
+      "sequence": 4,
+      "status": "pending",
+      "company": "SCA Skog Sundsvall",
+      "address": "Ortvikens Pappersbruk",
+      "city": "Sundsvall",
+      "country": "SE",
+      "coordinates": [17.2847, 62.4134],
+      "scheduledWindow": {
+        "start": "2024-12-07T19:00:00Z",
+        "end": "2024-12-07T21:00:00Z"
+      },
+      "specialInstructions": "Paper mill entrance via Gate C. Present transport documents at security. Heavy industrial zone - high-vis vest mandatory.",
+      "contactPhone": "+46 60 19 30 00",
+      "requiredDocuments": ["CMR", "Delivery Note", "Safety Certification"]
+    },
+    {
+      "stopId": "DEL-005",
+      "sequence": 5,
+      "status": "pending",
+      "company": "Wärtsilä Finland Oy - Vaasa",
+      "address": "Puuvillakuja 3",
+      "city": "Vaasa",
+      "country": "FI",
+      "coordinates": [21.5851, 63.0951],
+      "scheduledWindow": {
+        "start": "2024-12-08T08:00:00Z",
+        "end": "2024-12-08T10:00:00Z"
+      },
+      "specialInstructions": "After ferry arrival, proceed to main gate. EU customs clearance required. Machinery parts - handle with care. Crane assistance available.",
+      "contactPhone": "+358 10 709 0000",
+      "requiredDocuments": ["CMR", "Delivery Note", "Customs Declaration", "Packing List", "Certificate of Origin"]
+    },
+    {
+      "stopId": "DEL-006",
+      "sequence": 6,
+      "status": "pending",
+      "company": "Kesko Logistics - Helsinki Terminal",
+      "address": "Vanha Porvoontie 229",
+      "city": "Helsinki",
+      "country": "FI",
+      "coordinates": [25.1136, 60.2330],
+      "scheduledWindow": {
+        "start": "2024-12-08T14:00:00Z",
+        "end": "2024-12-08T16:00:00Z"
+      },
+      "specialInstructions": "Final destination. Report to logistics office before unloading. Mixed cargo - verify seal numbers. POD signature from warehouse manager required.",
+      "contactPhone": "+358 10 5322 000",
+      "requiredDocuments": ["CMR", "Delivery Note", "Customs Clearance Stamp", "Packing List"]
+    }
+  ]
+}
+
